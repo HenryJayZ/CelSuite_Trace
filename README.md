@@ -38,15 +38,21 @@ All verified Android packages are published under the Releases tab. Source code 
 
 | Platform | Edition | Format | Description |
 | :--- | :--- | :--- | :--- |
-| 📱 **Android** | Native Kotlin Client | `.apk` | Cel.Trace task manager, hibernator, cleaner, battery tools, widgets and stats |
+| 📱 **Android** | Normal (minified) | `.apk` (~4.6 MB) | Recommended. R8-minified + resource-shrunk build with every feature intact |
+| 📱 **Android** | Debug | `.apk` (~27 MB) | Full debug build for inspection and testing |
 
-Current release: `v2612.21.0` (versionCode 2612210). The debug-signed APK is attached to the [v2612.21.0 release](https://github.com/HenryJayZ/CelSuite_Trace/releases/tag/v2612.21.0), verified with Gradle unit tests plus Firebase Test Lab Robo and instrumentation walkthrough runs on Android 16 (API 36). See [CHANGELOG.md](CHANGELOG.md) for the full safety and UI fix list.
+Both APKs are signed with the same debug key so either one can be installed and updated independently without uninstalling.
+
+Current release: `v2612.21.1` (versionCode 2612211). Both a **debug APK** and a **small minified normal release APK** are attached to the [v2612.21.1 release](https://github.com/HenryJayZ/CelSuite_Trace/releases/tag/v2612.21.1) with all features intact and the same signing key. Verified with Gradle unit tests plus Firebase Test Lab instrumentation walkthrough and Robo smoke test on Android 16 (API 36). See [CHANGELOG.md](CHANGELOG.md) for the full Trace Monitor, Virus Guard and Hardware Hogs feature list.
 
 ---
 
 ## ✨ Feature Highlights
 
 - 🌸 **Pastel-Pink Liquid Glass Interface:** smoky translucent glass cards, bright high-contrast ink, animated pink glow, floating pill navigation, custom wallpaper support, dark glass mode and calm chime sounds.
+- 🛰️ **Trace Monitor (DevCheck-style):** live dashboard, hardware/GPU/display/memory/storage/audio panels, system/build/security/DRM info, battery health & graphs, Wi-Fi/mobile/SIM network details, app browser, Camera2 lens breakdowns, full sensor catalog and CPU cluster analysis.
+- 🦠 **Trace Guardian — Virus & Privacy Guard:** offline heuristic malware/privacy scan for installed apps & APK files, security posture checks and one-tap **Heal Phone** (cache sweep + RAM trim).
+- 🔥 **Hardware Hogs Monitor:** thermal pressure, RAM/swap, top RAM processes and ranked heavy apps by storage, screen time, network and battery risk, plus interactive diagnostics and local benchmarks.
 - 💤 **Hibernate & Lock:** select awake background apps and force-stop them with one tap, with a whitelist for protected apps and a web-verified system guard that skips critical OS packages before Force-Stop.
 - 🖥️ **Screen-Off Auto-Hibernate:** optional foreground monitor that sleeps non-whitelisted apps when the screen turns off.
 - 🧹 **Deep Storage Cleaner:** Deep Junk, Large Files, Photo Advisor and scheduled cleaning with WorkManager, plus safe cache/temp cleanup rules.
@@ -148,7 +154,7 @@ gradle :app:assembleDebug --console=plain
 
 - **Source repository:** [HenryJayZ/CelSuite_Trace_Source-Code](https://github.com/HenryJayZ/CelSuite_Trace_Source-Code)
 - **Design identity:** Pastel-pink CelWeave woven wallpaper, Cel Tracer feather + clipboard mark, Liquid Glass cards and pink glow accents
-- **Version line:** `v2612.21.0` (QA-verified build with safety, telemetry and UI fixes)
+- **Version line:** `v2612.21.1` (Trace Monitor + Virus Guard + Hardware Hogs release)
 
 ---
 

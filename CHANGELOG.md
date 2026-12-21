@@ -2,6 +2,36 @@
 
 All notable changes to **CelSuite - Trace** are documented in this file.
 
+## [v2612.21.1] - 2026-12-21
+
+### Added
+- **Trace Monitor tab** — a full DevCheck-inspired on-device hardware and telemetry suite built into CelSuite Trace:
+  - **Dashboard:** live CPU load graph with per-core frequencies, battery, network, apps, display, RAM & storage donuts, six quick tiles (Tests, Tools, My Device, Monitors, Benchmarks, Battery monitor), Trace Guardian heal/virus/hog shortcuts and a device uptime/deep-sleep card.
+  - **Hardware:** processor clusters, marketing name/ABI/governor, GPU (OpenGL ES / Vulkan via EGL), display modes/HDR/density, memory & swap/ZRAM, storage breakdown and mountable disk partitions, audio devices/codecs, Bluetooth capability checks and other hardware support flags.
+  - **System:** device identity, Android/OS build details, update flags (Treble, Mainline, dynamic partitions, A/B updates), security (AVB, bootloader lock, dm-verity, SELinux, root detection, build tags), runtime, environment and Widevine/ClearKey DRM properties.
+  - **Battery:** live percentage/status/remaining estimate, temperature/voltage/current/power, current history graph, capacity/health/charge-counter/cycle info and a System Monitor with current/voltage/level graphs.
+  - **Network:** active transport, carrier, link speed, signal bars/dBm/ASU, Ethernet, Wi-Fi hardware support checks, mobile connection/APN/interface/IPv4/IPv6/DNS/subnet/gateway details, SIM cards and opt-in public IP lookup.
+  - **Apps:** User / System / All filter, search, Name / Size / Date sort and installed app list with sizes.
+  - **Camera:** per-lens summary cards (main/front), full Camera2 details sheet (sensor size, pixel size, 35mm equivalent, crop factor, field of view, shutter speed, ISO range, capabilities, exposure/autofocus/white-balance/scene modes) and video profiles/EIS/high-speed flags.
+  - **Sensors:** complete Android sensor list with wake-up badges and detail cards (manufacturer, type, resolution, range, power, version).
+  - **CPU Analysis:** processor/cluster breakdown, `/proc/cpuinfo` and CPU Times raw viewers, efficiency/performance relative metrics and per-core type/vendor/revision/frequency/governor rows.
+- **Trace Guardian (Virus & Privacy Guard):** offline heuristic scan of installed apps and APK files for accessibility + overlay + SMS combinations, side-loaded Device Admin apps, notification-listener abuse, hidden sensitive apps, debuggable/outdated targets and untrusted installers, with severity badges, reasons, security posture checklist (bootloader, SELinux, root, screen lock, ADB, developer options) and App Info / Uninstall actions.
+- **Hardware Hogs monitor:** thermal status, CPU load, RAM/swap pressure, top RAM processes, usage-access prompt and ranked heavy apps based on storage, RAM, foreground screen time, network traffic and battery-heavy permissions.
+- **Heal Phone:** one-tap sweep of safe junk caches plus background RAM trim with live toast summary.
+- **Diagnostics & Benchmarks:** interactive vibration, chime and display color tests, automatic system health checks, and a local CPU/memory/storage benchmark.
+- **Two downloadable builds:** debug APK and a minified, resource-shrunk normal release APK signed with the same debug key so either can be installed/updated independently while keeping every feature.
+
+### Changed
+- Version bumped to `v2612.21.1` (versionCode 2612211).
+- Added `ACCESS_WIFI_STATE` and `VIBRATE` normal permissions; Bottom navigation now includes a Trace tab alongside Awake, Cleaner, Home, Apps and Tools.
+- Removed unused Material Icons dependencies and enabled R8 minification + resource shrinking for the normal release build to cut APK size dramatically.
+- Documented restricted fields honestly as `Not exposed by OS` / `Restricted` instead of inventing values where Android 16 blocks privileged access.
+
+### Verification
+- Gradle unit tests (including Threat Heuristics policy tests) + Debug/Release builds passed.
+- Firebase Test Lab instrumentation walkthrough capturing all original screens plus every Trace Monitor screen/scroll state on Android 16 (API 36).
+- Firebase Test Lab Robo smoke test on the minified release build.
+
 ## [v2612.21.0] - 2026-12-21
 
 ### Added
