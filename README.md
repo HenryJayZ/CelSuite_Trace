@@ -68,6 +68,41 @@ Current release: `v2612.21.1` (versionCode 2612211). Both a **debug APK** and a 
 
 ---
 
+## 🖥️ PC Edition (Linux)
+
+The same Trace identity rebuilt for the desktop with Python + Qt (PySide6), living in the source
+repository under `pc/`. It is a liquid-glass system monitor, process manager, cleaner, service
+manager and security guard that goes beyond Stacer and Windows Task Manager:
+
+- **Processes:** live CPU/RAM/disk/connection table, search and filters, details (open files,
+  sockets, environment, cgroup) and guarded actions (terminate, kill, kill tree, suspend, resume,
+  renice, I/O priority, CPU affinity).
+- **Hogs:** ranks processes and installed apps by resource pressure with reasons and actions.
+- **Hardware & System:** CPU cores/clocks/governors, GPU nodes, display server, memory, storage,
+  audio, USB/Bluetooth, cameras, sensors, distro/kernel/desktop, Secure Boot/TPM/LUKS/firewall/
+  SELinux posture and on-demand update checks.
+- **Battery & Power:** health, capacity, thermals, power profiles, suspend and lock.
+- **Network:** interfaces, routes, DNS, throughput graphs, opt-in public IP, live socket table.
+- **Apps / Uninstaller:** every package from apt/dpkg, rpm, pacman, flatpak and snap with sizes.
+- **Cleaner:** package/user caches, thumbnails, trash, temp files, rotated logs, journal vacuum and
+  unused runtimes - safe items pre-checked, review items moved to a restorable trash.
+- **Services & Startup:** systemd system/user units with start/stop/restart/enable/disable plus
+  autostart entries and cron jobs.
+- **Virus Guard:** offline heuristics for temp-path execution, deleted binaries, miner patterns,
+  kernel-thread masquerading, hidden processes, risky startup hooks, world-writable PATH entries,
+  `ld.so.preload` and more, with kill/quarantine and a posture checklist.
+- **Diagnostics & Benchmark:** display/audio/keyboard tests plus CPU, memory and disk scoring.
+
+```bash
+cd pc
+python3 -m pip install -r requirements.txt
+python3 run.py
+```
+
+Unit tests (`pytest`), an offscreen UI smoke driver and a screenshot renderer are included in `pc/`.
+
+---
+
 ## 🚀 App Architecture
 
 ```text
