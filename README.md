@@ -40,7 +40,7 @@ All verified Android packages are published under the Releases tab. Source code 
 | :--- | :--- | :--- | :--- |
 | 📱 **Android** | Native Kotlin Client | `.apk` | Cel.Trace task manager, hibernator, cleaner, battery tools, widgets and stats |
 
-Current source line: `v2612.21.0` (versionCode 2612210). APK builds are attached to the Releases tab after verification.
+Current release: `v2612.21.0` (versionCode 2612210). The debug-signed APK is attached to the [v2612.21.0 release](https://github.com/HenryJayZ/CelSuite_Trace/releases/tag/v2612.21.0), verified with Gradle unit tests plus Firebase Test Lab Robo and instrumentation walkthrough runs on Android 16 (API 36). See [CHANGELOG.md](CHANGELOG.md) for the full safety and UI fix list.
 
 ---
 
@@ -148,7 +148,7 @@ gradle :app:assembleDebug --console=plain
 
 - **Source repository:** [HenryJayZ/CelSuite_Trace_Source-Code](https://github.com/HenryJayZ/CelSuite_Trace_Source-Code)
 - **Design identity:** Pastel-pink CelWeave woven wallpaper, Cel Tracer feather + clipboard mark, Liquid Glass cards and pink glow accents
-- **Version line:** `v2612.21.0` (in testing and bug-fix pass)
+- **Version line:** `v2612.21.0` (QA-verified build with safety, telemetry and UI fixes)
 
 ---
 
