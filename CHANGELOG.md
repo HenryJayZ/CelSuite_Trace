@@ -32,6 +32,13 @@ All notable changes to **CelSuite - Trace** are documented in this file.
 - Firebase Test Lab instrumentation walkthrough capturing all original screens plus every Trace Monitor screen/scroll state on Android 16 (API 36).
 - Firebase Test Lab Robo smoke test on the minified release build.
 
+### PC Edition (Linux)
+- Added the CelSuite Trace PC app under `pc/` (Python 3 + PySide6 + psutil): 17 pages covering dashboard, processes, hogs, hardware, system info, CPU analysis, sensors, battery/power, network, camera, apps, cleaner, services & startup, uninstaller, virus guard, diagnostics and benchmark.
+- Process manager with details (files, sockets, environment, cgroup) and guarded actions (terminate/kill/kill tree/suspend/resume/renice/ionice/affinity).
+- Trace Guardian heuristics for temp-path execution, deleted binaries, miner patterns, kernel-thread masquerading, hidden processes, risky startup commands, world-writable PATH entries and `ld.so.preload`, with kill/quarantine.
+- Storage cleaner with protected-path guards, safe-by-default selection and a restorable trash for review items.
+- 27 unit tests, an offscreen UI smoke driver and a page screenshot renderer; verified on Ubuntu 24.04 with Qt 6.12 offscreen.
+
 ## [v2612.21.0] - 2026-12-21
 
 ### Added
