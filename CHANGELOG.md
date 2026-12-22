@@ -2,6 +2,34 @@
 
 All notable changes to **CelSuite - Trace** are documented in this file.
 
+## [v2612.21.2] - 2026-12-21
+
+### Added
+- **Wind whoosh sound** on tab changes (Android + PC), synthesized from band-limited noise with a sweeping filter and a 140 ms rate limit so repeated taps stay airy instead of annoying.
+- **Floating Stop control:** a large ✕ STOP bubble at the top-right above other apps while freezing, plus an ongoing notification with a backup “Stop freezing” action.
+- **Storage Analyzer (Android + PC):** explorable folder browser with recursive sizes, sort by size/name/date, “largest files” scan, per-entry actions (open with the default app through FileProvider, share, delete with guards).
+- **Protected-apps override** in the Awake selector with an explicit risk warning.
+- **Keyguard feature controls** in Device Admin (camera, notifications, fingerprint, trust agents).
+- Shizuku-aware actions: refresh privileged telemetry, auto-launch the installed Shizuku fork, detect forks by package name.
+- Real per-process RAM through Shizuku `dumpsys meminfo` when the OS hides other processes.
+
+### Changed
+- Bottom navigation is now **Cleaner · Apps · Home · Trace · Settings**; the Awake selector moved into the Home rocket (no separate tab).
+- The Settings section rail floats and collapses with animation, giving settings content the full width.
+- The Awake selector header auto-hides while scrolling and Select Safe / Respawn are floating buttons.
+- Benchmarks average multiple rounds instead of one noisy run.
+- Apps list redesigned CCleaner-style: compact rows, tap for details, right-side check circles, select-all, icon actions.
+
+### Fixed
+- Freezing could stop after one app or half the batch and report success; it now retries each Force-Stop up to 3 times, ignores stale callbacks, only targets running packages and has a watchdog. Late callbacks can no longer restart a finished session.
+- Device Admin activation now falls back to Security settings when the activation screen is missing.
+- Accessibility Settings under the service opens the app's Settings tab instead of the dashboard.
+- Usage Access is re-checked on resume, so the grant bubble disappears without a manual refresh.
+- Photo Advisor reports permission problems and empty results instead of doing nothing; its disclaimer now sits above the actions.
+- Single-app uninstall no longer says “batch queue completed”.
+- Virus findings can be ignored; reply feedback for uninstalls refreshed the list.
+- Security posture rows open the matching Android setting.
+
 ## [v2612.21.1] - 2026-12-21
 
 ### Added
