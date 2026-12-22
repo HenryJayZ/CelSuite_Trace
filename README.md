@@ -39,7 +39,7 @@ All verified Android packages are published under the Releases tab. Source code 
 | Platform | Edition | Format | Description |
 | :--- | :--- | :--- | :--- |
 | 📱 **Android** | Normal (minified) | `.apk` (~4.6 MB) | Recommended. R8-minified + resource-shrunk build with every feature intact |
-| 📱 **Android** | Debug | `.apk` (~27 MB) | Full debug build for inspection and testing |
+| 📱 **Android** | Debug | `.apk` (~21 MB) | Full debug build for inspection and testing |
 
 Both APKs are signed with the same debug key so either one can be installed and updated independently without uninstalling.
 
