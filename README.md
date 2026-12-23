@@ -43,7 +43,7 @@ All verified Android packages are published under the Releases tab. Source code 
 
 Both APKs are signed with the same debug key so either one can be installed and updated independently without uninstalling.
 
-The **PC Edition** (Linux desktop, Python + Qt) ships as source in the same release: `CelSuiteTrace-PC-v2612.21.1-source.tar.gz`.
+The **PC Edition** binaries are attached to the release; all source code lives in the private [CelSuite_Trace_Source-Code](https://github.com/HenryJayZ/CelSuite_Trace_Source-Code) repository.
 
 Current release: `v2612.21.3` (versionCode 2612213). Both a **debug APK** and a **small minified normal release APK** are attached to the [v2612.21.3 release](https://github.com/HenryJayZ/CelSuite_Trace/releases/tag/v2612.21.3) with all features intact and the same signing key, next to the PC edition source. Verified with Gradle unit tests plus Firebase Test Lab instrumentation walkthrough on Android 16 (API 36). See [CHANGELOG.md](CHANGELOG.md) for the full fix list.
 
