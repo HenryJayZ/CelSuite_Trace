@@ -7,7 +7,13 @@ All notable changes to **CelSuite - Trace** are documented in this file.
 ### Added
 - **Per-app internet usage** on Android, the PySide6 PC edition **and** the new Rust PC edition: separate download/upload speeds, session totals that persist until you press Reset, and sorting by ↓ speed, ↑ speed, ↓ total or ↑ total - built for spotting hidden processes that use the network. Android reads per-UID TrafficStats, the PC editions parse per-socket TCP_INFO counters from `ss -i`.
 - **Rust PC edition foundation** (`pc-rust/`, egui/eframe 0.38 with the glow renderer): liquid-glass shell with all 16 pages, a live Dashboard (CPU graph, per-core bars, RAM/swap, disk/network rates, uptime), CPU Analysis, Network (internet usage table) and Hardware / System Info pages fed by a new Rust inventory collector (`/proc`, `/sys`, DMI, hwmon, power supply, mounts, interfaces, cameras).
-- Rust collectors for `/proc/stat` CPU deltas, memory/swap, disk/network rates, per-process network usage, and hardware inventory, with **11 unit tests**.
+- Rust collectors for `/proc/stat` CPU deltas, memory/swap, disk/network rates, per-process network usage, hardware inventory, apps, storage, cleaner, services, security heuristics and benchmark, with **15 unit tests**.
+- **Every Rust PC page is live**: Processes (search, sort, context actions, details), Hogs, CPU Analysis, Sensors, Battery & Power, Network, Camera, Apps, Storage Analyzer, Cleaner, Services & Startup, Virus Guard and Benchmark.
+- **Animated liquid-glass Rust UI**: drifting wallpaper, ambient glow orbs, animated sidebar pill, page fade/slide transitions, hover glass cards, glowing ring gauges, gradient charts and toasts; wallpaper, icon and Inter font are embedded in the binary.
+- **Windows x86_64 binary** for the Rust PC edition (cross-compiled with the native `sysinfo` backend).
+
+### Fixed
+- **Screen-lock summoning**: retired automatic screen-off hibernation (onboarding no longer defaults it on), stopped the legacy screen-off monitor, and blocked hibernate launches while the keyguard is locked so Trace never opens Settings or freezes apps by itself when the screen locks.
 
 ### Changed
 - Version bumped to `v2612.21.3` (versionCode 2612213) across Android, the PySide6 PC edition and the Rust PC edition.

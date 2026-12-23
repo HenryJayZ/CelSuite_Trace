@@ -68,12 +68,12 @@ Current release: `v2612.21.3` (versionCode 2612213). Both a **debug APK** and a 
 
 ---
 
-## 🖥️ PC Edition (Linux)
+## 🖥️ PC Edition (Linux + Windows)
 
 Two desktop editions live in the source repository:
 
 - `pc/` - the complete PySide6 edition (Qt 6, all 18 pages).
-- `pc-rust/` - the new native Rust edition (egui/eframe with the OpenGL renderer), built for speed and a tiny binary. It already has the liquid-glass shell with all 16 pages, a live dashboard, CPU analysis, per-app internet usage and hardware/system inventory, with unit tests for every collector.
+- `pc-rust/` - the new native Rust edition (egui/eframe with the OpenGL renderer), built for speed and a tiny binary. Animated liquid glass shell with all 16 pages live, embedded wallpaper/icon/font, and Linux + Windows x86_64 binaries attached to the release.
 
 Both are liquid-glass system monitors, process managers, cleaners, service managers and security guards that go beyond Stacer and Windows Task Manager:
 
