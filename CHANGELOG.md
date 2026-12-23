@@ -2,6 +2,21 @@
 
 All notable changes to **CelSuite - Trace** are documented in this file.
 
+## [v2612.21.3] - 2026-12-23
+
+### Added
+- **Per-app internet usage** on Android, the PySide6 PC edition **and** the new Rust PC edition: separate download/upload speeds, session totals that persist until you press Reset, and sorting by ↓ speed, ↑ speed, ↓ total or ↑ total - built for spotting hidden processes that use the network. Android reads per-UID TrafficStats, the PC editions parse per-socket TCP_INFO counters from `ss -i`.
+- **Rust PC edition foundation** (`pc-rust/`, egui/eframe 0.38 with the glow renderer): liquid-glass shell with all 16 pages, a live Dashboard (CPU graph, per-core bars, RAM/swap, disk/network rates, uptime), CPU Analysis, Network (internet usage table) and Hardware / System Info pages fed by a new Rust inventory collector (`/proc`, `/sys`, DMI, hwmon, power supply, mounts, interfaces, cameras).
+- Rust collectors for `/proc/stat` CPU deltas, memory/swap, disk/network rates, per-process network usage, and hardware inventory, with **11 unit tests**.
+
+### Changed
+- Version bumped to `v2612.21.3` (versionCode 2612213) across Android, the PySide6 PC edition and the Rust PC edition.
+
+### Verification
+- Android build + unit tests passed; Firebase Test Lab instrumentation walkthrough on Android 16 (API 36).
+- PC (PySide6): 34 pytest tests + 18-page offscreen UI smoke.
+- PC (Rust): 11 cargo tests; the GUI was rendered under Xvfb for visual verification of Dashboard, CPU Analysis, Network and Hardware pages.
+
 ## [v2612.21.2] - 2026-12-21
 
 ### Added

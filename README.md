@@ -45,7 +45,7 @@ Both APKs are signed with the same debug key so either one can be installed and 
 
 The **PC Edition** (Linux desktop, Python + Qt) ships as source in the same release: `CelSuiteTrace-PC-v2612.21.1-source.tar.gz`.
 
-Current release: `v2612.21.2` (versionCode 2612212). Both a **debug APK** and a **small minified normal release APK** are attached to the [v2612.21.2 release](https://github.com/HenryJayZ/CelSuite_Trace/releases/tag/v2612.21.2) with all features intact and the same signing key. Verified with Gradle unit tests plus Firebase Test Lab instrumentation walkthrough on Android 16 (API 36). See [CHANGELOG.md](CHANGELOG.md) for the full fix list.
+Current release: `v2612.21.3` (versionCode 2612213). Both a **debug APK** and a **small minified normal release APK** are attached to the [v2612.21.3 release](https://github.com/HenryJayZ/CelSuite_Trace/releases/tag/v2612.21.3) with all features intact and the same signing key, next to the PC edition source. Verified with Gradle unit tests plus Firebase Test Lab instrumentation walkthrough on Android 16 (API 36). See [CHANGELOG.md](CHANGELOG.md) for the full fix list.
 
 ---
 
@@ -70,9 +70,12 @@ Current release: `v2612.21.2` (versionCode 2612212). Both a **debug APK** and a 
 
 ## 🖥️ PC Edition (Linux)
 
-The same Trace identity rebuilt for the desktop with Python + Qt (PySide6), living in the source
-repository under `pc/`. It is a liquid-glass system monitor, process manager, cleaner, service
-manager and security guard that goes beyond Stacer and Windows Task Manager:
+Two desktop editions live in the source repository:
+
+- `pc/` - the complete PySide6 edition (Qt 6, all 18 pages).
+- `pc-rust/` - the new native Rust edition (egui/eframe with the OpenGL renderer), built for speed and a tiny binary. It already has the liquid-glass shell with all 16 pages, a live dashboard, CPU analysis, per-app internet usage and hardware/system inventory, with unit tests for every collector.
+
+Both are liquid-glass system monitors, process managers, cleaners, service managers and security guards that go beyond Stacer and Windows Task Manager:
 
 - **Processes:** live CPU/RAM/disk/connection table, search and filters, details (open files,
   sockets, environment, cgroup) and guarded actions (terminate, kill, kill tree, suspend, resume,
