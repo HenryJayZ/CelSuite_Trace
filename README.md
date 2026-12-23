@@ -173,13 +173,9 @@ The welcome flow explains the local-only data model before you continue. No pass
 
 The private source repository contains the Gradle project, tracked signing artifacts and notes:
 
-- `apk/SIGNING_INFO.txt` documents the build version and debug signing identity.
-- `apk/debug-signing.keystore` is the tracked debug signing keystore (also mirrored as `apk/debug-signing.keystore.base64`).
 - `apk/CelSuiteTrace-v2612.12.0-debug.apk` and `zip/CelSuiteTrace-v2612.12.0-apk.zip` are the original baseline artifacts from the first source import.
+- Signing identities, keystores and passwords are intentionally not published here.
 - For new builds, set `KEYSTORE_PATH`, `STORE_PASSWORD` and `KEY_PASSWORD` for the release signing config, or use the debug keystore for local testing.
-- Debug signing certificate used by the existing builds:
-  - SHA-1: `D6:93:8C:F7:69:07:17:A5:AB:98:D6:20:B0:0A:88:41:D8:99:35:AD`
-  - SHA-256: `86:64:EF:5D:2A:6F:0C:2D:B8:E5:E4:C8:E3:65:82:C1:AD:58:95:FF:2B:AF:D7:66:E5:31:E8:EC:AC:59:70:F0`
 
 ```bash
 # Example local debug build
