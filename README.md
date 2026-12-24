@@ -45,7 +45,7 @@ Both APKs are signed with the same debug key so either one can be installed and 
 
 The **PC Edition** binaries are attached to the release; all source code lives in the private [CelSuite_Trace_Source-Code](https://github.com/HenryJayZ/CelSuite_Trace_Source-Code) repository.
 
-Current release: `v2612.21.3` (versionCode 2612213). Both a **debug APK** and a **small minified normal release APK** are attached to the [v2612.21.3 release](https://github.com/HenryJayZ/CelSuite_Trace/releases/tag/v2612.21.3) with all features intact and the same signing key, next to the PC edition source. Verified with Gradle unit tests plus Firebase Test Lab instrumentation walkthrough on Android 16 (API 36). See [CHANGELOG.md](CHANGELOG.md) for the full fix list.
+Latest PC release: `v2612.23.0` ([release page](https://github.com/HenryJayZ/CelSuite_Trace/releases/tag/v2612.23.0)). Android release: `v2612.21.3` (versionCode 2612213). Both a **debug APK** and a **small minified normal release APK** are attached to the [v2612.21.3 release](https://github.com/HenryJayZ/CelSuite_Trace/releases/tag/v2612.21.3) with all features intact and the same signing key, next to the PC edition source. Verified with Gradle unit tests plus Firebase Test Lab instrumentation walkthrough on Android 16 (API 36). See [CHANGELOG.md](CHANGELOG.md) for the full fix list.
 
 ---
 
@@ -56,7 +56,7 @@ Current release: `v2612.21.3` (versionCode 2612213). Both a **debug APK** and a 
 - 🦠 **Trace Guardian — Virus & Privacy Guard:** offline heuristic malware/privacy scan for installed apps & APK files, security posture checks and one-tap **Heal Phone** (cache sweep + RAM trim).
 - 🔥 **Hardware Hogs Monitor:** thermal pressure, RAM/swap, top RAM processes and ranked heavy apps by storage, screen time, network and battery risk, plus interactive diagnostics and local benchmarks.
 - 💤 **Hibernate & Lock:** select awake background apps and force-stop them with one tap, with a whitelist for protected apps and a web-verified system guard that skips critical OS packages before Force-Stop.
-- 🖥️ **Screen-Off Auto-Hibernate:** optional foreground monitor that sleeps non-whitelisted apps when the screen turns off.
+- 🛡️ **Screen-lock safety:** automatic screen-off hibernation was retired so Trace never opens Settings or freezes apps on its own when the screen locks. Freeze batches remain available from the Home rocket, widgets and Quick Settings tiles.
 - 🧹 **Deep Storage Cleaner:** Deep Junk, Large Files, Photo Advisor and scheduled cleaning with WorkManager, plus safe cache/temp cleanup rules.
 - 🔋 **Battery Profiler & Super Battery Saver:** battery and temperature telemetry, configurable thresholds, optional system Battery Saver automation, and Shizuku / `WRITE_SECURE_SETTINGS` shortcuts.
 - 🧠 **Awake Apps & Process Control:** live process scanning, per-app hibernation selections, relaunch tracking, app search and installed-app audit.
@@ -91,7 +91,7 @@ Both are liquid-glass system monitors, process managers, cleaners, service manag
   unused runtimes - safe items pre-checked, review items moved to a restorable trash.
 - **Services & Startup:** systemd system/user units with start/stop/restart/enable/disable plus
   autostart entries and cron jobs.
-- **Virus Guard:** offline heuristics for temp-path execution, deleted binaries, miner patterns,
+- **Malware Guard (Rust PC) / Virus Guard (Android):** offline heuristics for temp-path execution, deleted binaries, miner patterns,
   kernel-thread masquerading, hidden processes, risky startup hooks, world-writable PATH entries,
   `ld.so.preload` and more, with kill/quarantine and a posture checklist.
 - **Diagnostics & Benchmark:** display/audio/keyboard tests plus CPU, memory and disk scoring.

@@ -2,6 +2,26 @@
 
 All notable changes to **CelSuite - Trace** are documented in this file.
 
+## [v2612.23.0] - 2026-12-24
+
+### Added (Rust PC edition)
+- **Zoom controls:** top-bar `− / % / +` pill, `Ctrl +`, `Ctrl -`, `Ctrl 0` reset and `Ctrl + mouse wheel`; default zoom is 112% for comfortable reading. Saved to `~/.config/celtrace/settings.conf`.
+- **Soft UI audio:** synthesized warm chimes and a gentle airy tab sound (replacing the old whoosh) with a top-bar mute toggle.
+- **Real app icons:** Apps page resolves freedesktop icon themes (PNG/SVG/XPM rasterised via gdk-pixbuf-thumbnailer, rsvg-convert or ImageMagick) with an on-disk cache and letter-avatar fallback.
+- **Collapsible sidebar:** collapse to an icon-only rail with tooltips; sidebar order is now Dashboard, Processes, Hogs, Services & Startup, SYSTEM dropdown (Hardware → Camera), Apps, Storage Analyzer, Cleaner, Malware Guard, Benchmark.
+- **Network monitor:** Download now / Upload now tiles, live download & upload sparkline charts, Total download / Total upload from kernel interface counters since boot (continues while the app is closed — no tray/dock required).
+- Renamed **Virus Guard → Malware Guard** in the PC editions.
+
+### Fixed (Rust PC edition)
+- Long kernel command lines in System Info / Hardware cards no longer overflow their cards into neighbouring columns; monospace text is clipped to the card width and long values truncate cleanly.
+- Hogs score column alignment cleaned up.
+- App icons, zoom, audio toggle and sidebar state persist between launches.
+
+### Verification
+- **15 → 18 cargo tests** passing (including WAV synthesis/levels).
+- **All 16 pages screenshotted under Xvfb** at default zoom, plus collapsed-sidebar and 130% zoom layouts verified.
+- Linux x86_64 and Windows x86_64 release binaries built.
+
 ## [v2612.21.3] - 2026-12-23
 
 ### Added
